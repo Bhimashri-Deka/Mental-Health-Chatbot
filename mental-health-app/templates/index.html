@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Health Buddy</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" />
+        <h2>Your Mental Health Buddy 🌱</h2>
+        <p>You are safe here</p>
+
+    </div>
+
+    <div id="chat-box" class="chat-box">
+        <div class="bot-msg">
+            Hi 💙 I’m here to listen.  
+            How are you feeling today?
+        </div>
+    </div>
+<!-- Get Started button -->
+  <button id="startBtn" class="start-btn">Get Started</button>
+
+  <!-- 🌿 Calm Disclaimer -->
+  <div id="calmDisclaimer" class="calm-disclaimer">
+    <p class="calm-line1">A calm space for gentle support 🤍</p>
+    <p class="calm-line2">For professional care, humans are always best ♡</p>
+  </div>
+    <div class="chat-input">
+        <input type="text" id="user-input" placeholder="Type your feelings here..." />
+        <button onclick="sendMessage()">💌</button>
+    </div>
+</div>
+
+</body>
+<script src="/static/script.js"></script>
+</html>

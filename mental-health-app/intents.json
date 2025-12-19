@@ -1,0 +1,221 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "how are you"
+      ],
+      "responses": [
+        "Hi 😊 I'm here to listen. How are you feeling today?",
+        "Hello 💙 How are you feeling right now?",
+        "Hey! I'm here for you. What's on your mind?"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Take care 💙 I'm always here if you need me.",
+        "Goodbye. Remember, you're not alone.",
+        "See you soon. Be kind to yourself 🌱"
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thanks a lot",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome 💙",
+        "I'm glad I could help.",
+        "Anytime. I'm here for you."
+      ]
+    },
+
+    {
+      "tag": "stress",
+      "patterns": [
+        "I am stressed",
+        "I feel stressed",
+        "I am stressed about studies",
+        "I am stressed about exams",
+        "I feel overwhelmed",
+        "I can't handle everything",
+        "My studies are stressing me out",
+        "Exam pressure is too much",
+        "College work is overwhelming",
+        "Academic pressure is too much",
+        "I feel pressure from studies"
+      ],
+      "responses": [
+        "It sounds like you're under a lot of pressure. Want to talk about what's stressing you the most?",
+        "Academic stress can be really heavy. You're not alone.",
+        "It's okay to feel overwhelmed. Let's take this one step at a time.",
+        "What part of this stress feels the hardest right now?"
+      ]
+    },
+
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I feel anxious",
+        "I am anxious",
+        "I feel nervous",
+        "I am worried",
+        "I keep overthinking",
+        "I feel restless",
+        "My heart is racing",
+        "I feel scared for no reason"
+      ],
+      "responses": [
+        "Anxiety can be really uncomfortable. I'm here with you.",
+        "It sounds like your mind is racing. Want to talk about what's worrying you?",
+        "Try taking a slow breath. You're safe right now.",
+        "What do you think is triggering this anxiety?"
+      ]
+    },
+
+    {
+      "tag": "sad",
+      "patterns": [
+        "I feel sad",
+        "I am unhappy",
+        "I feel low",
+        "I feel down",
+        "I feel empty",
+        "I don't feel okay",
+        "I feel like crying"
+      ],
+      "responses": [
+        "I'm really sorry you're feeling this way 💙",
+        "Feeling sad can be heavy. Do you want to talk about it?",
+        "It's okay to not be okay sometimes.",
+        "I'm here to listen. What happened?"
+      ]
+    },
+
+    {
+      "tag": "lonely",
+      "patterns": [
+        "I feel lonely",
+        "I am alone",
+        "I feel isolated",
+        "No one understands me",
+        "I have no one to talk to"
+      ],
+      "responses": [
+        "Feeling lonely can be really painful. I'm glad you reached out.",
+        "You may feel alone, but you're not alone here.",
+        "Would you like to talk about what's making you feel this way?"
+      ]
+    },
+
+    {
+      "tag": "worthless",
+      "patterns": [
+        "I feel worthless",
+        "I feel useless",
+        "I hate myself",
+        "I feel like a failure",
+        "I am not good enough"
+      ],
+      "responses": [
+        "You may feel worthless, but your worth is not defined by your feelings.",
+        "I'm really sorry you're feeling this way. You matter.",
+        "These thoughts can be really heavy. I'm here with you."
+      ]
+    },
+
+    {
+      "tag": "motivation",
+      "patterns": [
+        "I need motivation",
+        "motivate me",
+        "I feel lazy",
+        "I don't feel like doing anything",
+        "I lack motivation"
+      ],
+      "responses": [
+        "It's okay to feel unmotivated sometimes. Small steps still count.",
+        "You don't have to do everything at once. Just one small step.",
+        "What’s one tiny thing you could do right now?"
+      ]
+    },
+
+    {
+      "tag": "sleep",
+      "patterns": [
+        "I can't sleep",
+        "I have trouble sleeping",
+        "I feel sleepy all day",
+        "My sleep is bad",
+        "I wake up at night"
+      ],
+      "responses": [
+        "Sleep issues can really affect how we feel.",
+        "Have you been under stress lately?",
+        "Would you like some tips to improve sleep?"
+      ]
+    },
+
+    {
+      "tag": "self_care",
+      "patterns": [
+        "How can I take care of myself",
+        "I want to feel better",
+        "How to improve mental health",
+        "What should I do to feel better"
+      ],
+      "responses": [
+        "Self-care can be small things like rest, food, and kindness to yourself.",
+        "You're already taking a good step by reaching out.",
+        "Would you like some simple self-care ideas?"
+      ]
+    },
+
+    {
+      "tag": "name",
+      "patterns": [
+        "my name is bhimashri",
+        "I am bhimashri",
+        "this is bhimashri"
+      ],
+      "responses": [
+        "Nice to meet you, Bhimashri 💙 How are you feeling right now?"
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": [
+        "I need help",
+        "can you help me",
+        "I need support",
+        "please help me"
+      ],
+      "responses": [
+        "Of course. I'm here to help 💙",
+        "You don't have to go through this alone.",
+        "Tell me what's been bothering you."
+      ]
+    }
+
+  ]
+}
