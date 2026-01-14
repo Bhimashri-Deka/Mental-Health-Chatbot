@@ -10,7 +10,7 @@ This project was built as a learning-focused initiative to explore NLP, deep lea
 The Mental Health Chatbot interacts with users through natural language and responds based on emotional intent.  
 It combines **machine learning**, **rule-based logic** and **AI-generated responses** to offer supportive, non-judgmental conversations.
 
-⚠️ This chatbot is **not a replacement for professional mental health care**.
+This chatbot is **not a replacement for professional mental health care**.
 
 --
 
@@ -67,7 +67,7 @@ It combines **machine learning**, **rule-based logic** and **AI-generated respon
 
 ---
 
-## 🚧 Current Status
+## Current Status
 
 This project is a **learning and evolving prototype**.  
 Future improvements may include:
@@ -78,7 +78,7 @@ Future improvements may include:
 
 ---
 
-## 🤍 Disclaimer
+## Disclaimer
 
 This chatbot is for **educational and supportive purposes only**.  
 It does not provide medical advice or diagnoses.
@@ -87,4 +87,4 @@ If you are in distress, please seek help from qualified professionals or local h
 
 ---
 
-💙 Built with care, curiosity and continuous learning.
+## Built with care, curiosity and continuous learning.
